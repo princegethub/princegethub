@@ -13,12 +13,12 @@
 
 ## 🚀 About Me
 
-> **Passionate Full-Stack Developer & DevOps Engineer** with 1.5+ years of experience in designing and deploying scalable, production-ready applications.
+> **Passionate Full-Stack Developer & DevOps Engineer** with 3.5+ years of experience in designing and deploying scalable, production-ready applications.
 
 - 🏢 **Current Role:** Full-Stack Software Developer at **[Tutree India Technologies Private Limited](https://tutree.com/)**
 - 🎓 **Education:** B.Tech in Computer Science from **Maharishi Dayanand University**
 - 📍 **Location:** Noida, Uttar Pradesh, India
-- 💼 **Experience:** Full Stack Developer & DevOps — Tutree (Apr 2025–Present, 6+ mo) | MarketingExl (Sep 2024–Apr 2025, 8+ mo)
+- 💼 **Experience:** Full Stack Developer & DevOps — Tutree (Apr 2025–Present, 2+ year) | MarketingExl (Sep 2024–Apr 2025, 8+ mo)
 - 🔍 **Specialization:** MERN Stack, PostgreSQL, React Native, Cloud & DevOps (AWS, Docker, Kubernetes, CI/CD, Terraform, Ansible)
 
 ### 🎯 Current Focus
